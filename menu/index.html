@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>menu dijital</title>
+	<style>
+		body{
+			margin: 0;
+			padding: 0;
+			background: #00bb9f;
+		}
+		h1{
+			font-size: 40px;
+			text-align: center;
+			background: #00fa9a;
+			padding: 5px;
+			margin: 0;
+		}
+	.main{
+		display: flex;
+		flex-direction: column;
+		margin: auto;
+		max-width: 100%;
+	}
+		div{
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+			height: 80vh;
+			background: #eee;
+			padding: 0;
+			border: 2px solid #000;
+			border-radius: 5px;
+			margin: 30px;
+		}
+		h2{
+			text-align: center;
+			font-size: 30px;
+			margin: 0;
+		}
+		h3{
+			padding-left: 10px;
+		}
+		.section{
+			display: flex;
+			flex-direction: row;
+			margin: 20px auto;
+			width: 90%;
+			background: none;
+			border: none;
+		}
+		img{
+			width: 95%;
+			height: 60vh;
+			margin: auto;
+			margin-top: 5px;
+			margin-bottom: 30px;
+			object-fit: cover;
+		}
+		@media (max-width: 900px){
+			.main{
+				flex-direction: column;
+				padding: 20px;
+			}
+			img{
+				object-fit: cover;
+				height: 400px;
+			}
+			div{
+				margin: auto;
+				margin-top: 30px;
+				height: 60vh;
+			}
+			.section{
+				flex-direction: column;
+			}
+		}
+	</style>
+</head>
+<body>
+<h1>almuerzos</h1>	
+<main class="main"> 
+
+<section class="section">
+
+<div>
+<h2>pollo broaster 6$</h2>
+<img src="IMG-20260309-WA0007.jpg">
+<h3>ingredientes: 6 piesas de pollo frito, 6 arepitas fritas, ensalada rayada y salsas</h3>
+</div>
+
+<div>
+<h2>pollo broaster 4$</h2>
+<img src="IMG_20260508_122144655.jpg">
+<h3>ingredientes: 2 piesas de pollo frito, 4 arepitas, tajadas fritas, ensalada rayada y salsas</h3>
+</div>
+
+</section>
+
+<section class="section">
+<div>
+<h2>arroz con pollo 4$</h2>
+<img src="IMG_20260423_122811.jpg">
+<h3>ingredientes: arroz, papas, carne gisada, bollos, y ensalada de papas con zanaorias </h3>
+</div>
+
+<diV>
+<h2>milanesa suiza 5$</h2>
+<img src="IMG_20260918_124427335.jpg">
+<h3>ingredientes: milanesa de pollo, jamon ahumado, queso amarillo, 4 arepitas fritas,
+ arroz y salsas</h3>
+</div>
+
+</section>
+
+<section class="section">
+<div>
+<h2>pasticho 6$</h2>
+<img src="IMG_20260627_110612715.jpg">
+<h3>ingredientes: pasta de pasticho, salsa blanca, carne molida, jamon, queso amarillo,
+ pan tostado y salsa </h3>
+</div>
+
+<div>
+<h2>chuleta de cerdo 5$</h2>
+<img src="IMG_20260506_145833.jpg">
+<h3>ingredientes: chuleta de cerdo, arroz, ensalada rayada o suiza, yuca o bollos y salsas</h3>
+</div>
+
+</section> 
+
+</main>
+
+
+</body>
+</html>
